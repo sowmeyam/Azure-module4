@@ -1,0 +1,5 @@
+Tasks To Be Performed:
+1. Deploy a VM from the previously created image
+2. Open port 80 in NSG
+3. Start the Apache2 service in the VM
+4. Verify if you are able to access the website
