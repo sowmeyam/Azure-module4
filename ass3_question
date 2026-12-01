@@ -1,0 +1,5 @@
+Tasks To Be Performed:
+1. Create a VM scale set with Ubuntu as OS
+2. Give min VM’s as 1 and maximum as 5
+3. For scale-out CPU % is 75 and increase by 1 VM
+4. For scale-in CPU % is 25 increase by 1 VM
