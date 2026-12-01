@@ -1,0 +1,5 @@
+Tasks To Be Performed:
+1. Create a VM in the west US region
+2. Select the Ubuntu image for creating the VM
+3. Open the SSH port
+4. Connect to the Linux VM using the terminal
